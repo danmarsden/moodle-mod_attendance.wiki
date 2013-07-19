@@ -2,12 +2,12 @@
 Everyone who uses this plugin is encouraged to contribute ideas about increasing its capabilities and user-friendliness. Together we can decide on a first update for it.
 ## Overview
 This page will explore features to enhance Moodle as a blended learning management solution. The module could have the following things in addition to its already wonderful features:
-1. Produce printable PDF timetables and reports that can be styled and exported
-1. Run a cron job that warns students and their instructors about exceeded absences
-1. Have calculation functions for its grade component
-1. Be optimized for taking attendance on a touchscreen device
-1. Usability tested for teachers/users
-1. Compatibility with Badges
+* Produce printable PDF timetables and reports that can be styled and exported
+* Run a cron job that warns students and their instructors about exceeded absences
+* Have calculation functions for its grade component
+* Be optimized for taking attendance on a touchscreen device
+* Usability tested for teachers/users
+* Compatibility with Badges
 ### Printable PDF rosters
 Many teachers don't use a smartphone in class or prefer to keep paper records of their attendance. Additionally, classes may be cross proctored during tests and it is useful to produce styled printable documents for teachers to use. This will take a lot of the manual exporting and excel styling some schools do with rosters.
 ### Run a cron job to warn about excess absences
