@@ -1,5 +1,5 @@
 ### Introduction
-Everyone who uses this plugin is encouraged to contribute ideas about increasing its capabilities and user-friendliness. Together we can decide on a first update for it.
+Everyone who uses this plugin is encouraged to contribute ideas about increasing its capabilities and user-friendliness. Together we can decide on a first update for it. Please add to the list in the overview, then give a brief explanation of your idea in a H3 entitled section underneath. Additionally, feel most free to add more or help to clarify points that are already explained.
 ### Overview
 This page will explore features to enhance Moodle as a blended learning management solution. The module could have the following things in addition to its already wonderful features:
 * Produce printable PDF rosters, timetables, and reports that can be styled and exported
