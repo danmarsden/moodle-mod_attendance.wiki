@@ -1,6 +1,6 @@
-# Introduction
+### Introduction
 Everyone who uses this plugin is encouraged to contribute ideas about increasing its capabilities and user-friendliness. Together we can decide on a first update for it.
-## Overview
+### Overview
 This page will explore features to enhance Moodle as a blended learning management solution. The module could have the following things in addition to its already wonderful features:
 * Produce printable PDF timetables and reports that can be styled and exported
 * Run a cron job that warns students and their instructors about exceeded absences
