@@ -13,7 +13,7 @@ This page will explore features to enhance Moodle as a blended learning manageme
 * Compatibility with Badges
 
 ### Printable PDF rosters
-Many teachers don't use a smartphone in class or prefer to keep paper records of their attendance. Additionally, classes may be cross proctored during tests and it is useful to produce styled printable documents for teachers to use. This will take a lot of the manual exporting and excel styling some schools do with rosters.
+Some classrooms don't have wifi coverage, many teachers simply don't use a smartphone in class or simply prefer to keep paper records of their attendance. Additionally, classes may be cross proctored during tests and it is useful to produce styled printable documents for teachers to use. This will take a lot of the manual exporting and excel styling some schools do with rosters.
 ### Run a cron job to warn about excess absences
 In some cases, students can fail a course if they do not complete a required amount of classes. A cron job might be able to send warnings to students and instructors of impending violations of this kind.
 ### Grade calculations
