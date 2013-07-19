@@ -6,6 +6,7 @@ This page will explore features to enhance Moodle as a blended learning manageme
 * Run a cron job that warns students and their instructors about exceeded absences
 * Export all attendance data with group column or other profile information
 * Have calculation functions for its grade component
+* Better error checking
 * Be optimized for taking attendance on a touchscreen device
 * Usability tested for teachers/users
 * Attendance import
@@ -17,13 +18,14 @@ Many teachers don't use a smartphone in class or prefer to keep paper records of
 In some cases, students can fail a course if they do not complete a required amount of classes. A cron job might be able to send warnings to students and instructors of impending violations of this kind.
 ### Grade calculations
 Calculating a mark for participation and attendance isn't always straight forward. If we can have the ability to use some operators in the moodle interface, it could be a great advantage for students to see their final grade in real time.
+### Error checking
+Many instructors are making the move to paperless records, however, the attendance plugin has a habit of not always completing its submission. This means at the end of a term, many teachers are surprised to find gaps in their attendance - the continue screen that follows the save submission. With some improved error and data caching we could ensure that attendance taken in the classroom is efficiently recorded.
 ### Touch screen optimized
-Many instructors are making the move to paperless records, however, the attendance plugin has a habit of not always completing its submission. With some improved error and data caching we could ensure that attendance taken in the classroom is efficiently recorded. Additionally, a touchscreen view would be able to display names, photos, and a toggle button to move through the states. Most instructors hit the little 'P' to mark all present then switch absent students. This could be improved with a large button at the top for 'All Present' or automatically mark all present when a session is opened - then one tap to mark absent and two taps for late etc.
+An optimized touchscreen view would be able to display names, photos, and a toggle button to move through the states that is a pleasure to use on a smartphone. Most instructors hit the little 'P' to mark all present then switch absent students. This could be improved with a large button at the top for 'All Present' or automatically mark all present when a session is opened - then one tap to mark absent and two taps for late etc.
 ### Improved usability
 Here a few ideas:
 * Button for save and go to next session (for instructors that complete their attendance at the end of the week)
 * A H2 tag placed on the session number and date on the taking screen.
 * Customizable categories/tags for sessions (ie. turn columns on or off in the all sessions screen, and add new columns)
-
 
 
