@@ -3,6 +3,7 @@ Everyone who uses this plugin is encouraged to contribute ideas about increasing
 ### Overview
 This page will explore features to enhance Moodle as a blended learning management solution. The module could have the following things in addition to its already wonderful features:
 * Produce printable PDF rosters, timetables, and reports that can be styled and exported
+* Create sessions by CSV
 * Run a cron job that warns students and their instructors about exceeded absences
 * Export all attendance data with group column or other profile information
 * Have calculation functions for its grade component
@@ -14,6 +15,8 @@ This page will explore features to enhance Moodle as a blended learning manageme
 
 ### Printable PDF rosters
 Some classrooms don't have wifi coverage, many teachers simply don't use a smartphone in class or simply prefer to keep paper records of their attendance. Additionally, classes may be cross proctored during tests and it is useful to produce styled printable documents for teachers to use. This will take a lot of the manual exporting and excel styling some schools do with rosters.
+### Create Sessions with CSV Import
+By creating a CSV file to import sessions we can easily produce large amounts of sessions with mistakes. Currently it's a little counter-intuitive. Any update to the session creation options might consider simplifying this step.
 ### Run a cron job to warn about excess absences
 In some cases, students can fail a course if they do not complete a required amount of classes. A cron job might be able to send warnings to students and instructors of impending violations of this kind.
 ### Grade calculations
