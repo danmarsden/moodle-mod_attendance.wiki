@@ -30,6 +30,7 @@ Here a few ideas:
 * Button for save and go to next session (for instructors that complete their attendance at the end of the week)
 * A H2 tag placed on the session number and date on the taking screen.
 * Customizable categories/tags for sessions (ie. turn columns on or off in the all sessions screen, and add new columns)
+
 ### Counting hours
 The mod showing the Attendance grade in Sessions at the report-page for any different student. It would be a great feature to see the Attendance Grade in hours. Not all sessions have the same duration!
 
