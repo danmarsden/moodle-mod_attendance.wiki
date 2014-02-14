@@ -2,17 +2,20 @@
 Everyone who uses this plugin is encouraged to contribute ideas about increasing its capabilities and user-friendliness. Together we can decide on a first update for it. Please add to the list in the overview, then give a brief explanation of your idea in a H3 entitled section underneath. Additionally, feel most free to add more or help to clarify points that are already explained.
 ### Overview
 This page will explore features to enhance Moodle as a blended learning management solution. The module could have the following things in addition to its already wonderful features:
+* Create classes/groups of students based on Groups of enrolled students in Moodle.
 * Produce printable PDF rosters, timetables, and reports that can be styled and exported
 * Create sessions by CSV
 * Run a cron job that warns students and their instructors about exceeded absences
 * Export all attendance data with group column or other profile information
 * Have calculation functions for its grade component
 * Better error checking
-* Be optimized for taking attendance on a touchscreen device
+* Be optimised for taking attendance on a touchscreen device
 * Usability tested for teachers/users
 * Attendance import
 * Compatibility with Badges
 
+### Create classes/groups of students based on Groups of enrolled students in Moodle.
+In some cases, students having to attend a session/lecture are coming from different groups in an institution, therefore it would be useful to have these groups of students automatically identified in auto_attendance module. At the moment it takes a huge amount of time to select every single student by clicking next to their name to create groups/classes.
 ### Printable PDF rosters
 Some classrooms don't have wifi coverage, many teachers simply don't use a smartphone in class or simply prefer to keep paper records of their attendance. Additionally, classes may be cross proctored during tests and it is useful to produce styled printable documents for teachers to use. This will take a lot of the manual exporting and excel styling some schools do with rosters.
 ### Create Sessions with CSV Import
