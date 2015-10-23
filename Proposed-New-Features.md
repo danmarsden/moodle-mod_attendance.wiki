@@ -13,6 +13,7 @@ This page will explore features to enhance Moodle as a blended learning manageme
 * Usability tested for teachers/users
 * Attendance import
 * Compatibility with Badges
+* Link to Events in Course Calendar
 
 ### Create classes/groups of students based on Groups of enrolled students in Moodle.
 In some cases, students having to attend a session/lecture are coming from different groups in an institution, therefore it would be useful to have these groups of students automatically identified in auto_attendance module. At the moment it takes a huge amount of time to select every single student by clicking next to their name to create groups/classes.
@@ -37,3 +38,5 @@ Here a few ideas:
 ### Counting hours
 The mod showing the Attendance grade in Sessions at the report-page for any different student. It would be a great feature to see the Attendance Grade in hours. Not all sessions have the same duration!
 
+### Link to Events in Course Calendar
+Add a feature that allows to use existing events in the course's calendar as sessions. This would greatly simplify the creation of sessions for sites keeping the class schedule in Moodle. Also it would greatly reduce data redundancy and also doesn't require the teacher to change events/sessions in two places in case a lecture is rescheduled.
